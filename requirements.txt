@@ -1,0 +1,9 @@
+langchain-groq>=0.2.0
+wikipedia
+requests
+streamlit>=1.40.0
+python-dotenv
+arxiv
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-core==0.3.59
